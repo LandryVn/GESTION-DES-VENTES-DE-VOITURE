@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/dao/AchatDAO.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/dao/ClientDAO.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/dao/VoitureDAO.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/models/Achat.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/models/Client.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/models/Voiture.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/utils/DBConnection.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/views/MainWindow.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/views/ClientPanel.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/views/AchatPanel.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/views/VoiturePanel.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/views/ListeVoitureNonVenduePanel.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/views/RecettesMensuellesPanel.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/models/Facture.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/models/LigneFacture.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/views/FactureDialog.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/utils/EmailSender.java</file>
+            <file>file:/C:/Users/USER/Documents/NetBeansProjects/GestionVenteVoitures/src/utils/FacturePDFGenerator.java</file>
+        </group>
+    </open-files>
+</project-private>
